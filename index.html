@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAHENDRAN TRADERS | DryChilli</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fffaf3;
+      color: #29231f;
+    }
+
+    header {
+      background: #8b1e16;
+      color: white;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    header h2 {
+      font-size: 24px;
+    }
+
+    header span {
+      color: #ffd166;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 75px 8%;
+      background: linear-gradient(120deg, #fff0d9, #ffe0bd);
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 52px);
+      color: #8b1e16;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      line-height: 1.7;
+      color: #59483e;
+    }
+
+    .hero button {
+      margin-top: 25px;
+      background: #8b1e16;
+      color: white;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 7px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    section {
+      padding: 55px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #8b1e16;
+      margin-bottom: 30px;
+      font-size: 29px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 22px;
+    }
+
+    .product {
+      background: white;
+      border: 1px solid #f0dfd0;
+      border-radius: 12px;
+      padding: 28px 20px;
+      text-align: center;
+      box-shadow: 0 5px 15px #0000000b;
+    }
+
+    .product .emoji {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    .product h3 {
+      color: #8b1e16;
+      margin-bottom: 10px;
+    }
+
+    .product p {
+      color: #76675f;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .pipeline {
+      background: #fff0e5;
+    }
+
+    .pipeline-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+    }
+
+    .stage {
+      background: white;
+      padding: 22px 12px;
+      text-align: center;
+      border-radius: 10px;
+      border: 1px solid #eed8c6;
+    }
+
+    .stage .emoji {
+      font-size: 32px;
+    }
+
+    .stage h3 {
+      margin: 12px 0 7px;
+      color: #8b1e16;
+      font-size: 17px;
+    }
+
+    .stage p {
+      color: #71635a;
+      font-size: 13px;
+    }
+
+    .status {
+      background: white;
+      border-radius: 12px;
+      padding: 28px;
+      max-width: 650px;
+      margin: auto;
+      box-shadow: 0 5px 18px #0000000b;
+    }
+
+    .status p {
+      padding: 12px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .green {
+      color: #168447;
+      font-weight: bold;
+    }
+
+    .footer {
+      background: #351b18;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>🌶️ MAHENDRAN <span>TRADERS</span></h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#pipeline">CI/CD</a>
+      <a href="#status">Status</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    <h1>🌶️ Quality DryChilli Wholesale</h1>
+    <p>
+      Welcome to MAHENDRAN TRADERS. Your trusted destination
+      for quality dry chillies, wholesale supply and retail
+      business. Fresh quality, reliable service and customer
+      satisfaction.
+    </p>
+    <button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+      Explore Products →
+    </button>
+  </div>
+
+  <section id="products">
+    <h2 class="section-title">Our Products 🌶️</h2>
+
+    <div class="products">
+      <div class="product">
+        <div class="emoji">🌶️</div>
+        <h3>Premium Dry Chilli</h3>
+        <p>Selected quality dry chillies for wholesale and retail customers.</p>
+      </div>
+
+      <div class="product">
+        <div class="emoji">🔥</div>
+        <h3>High Spicy Chilli</h3>
+        <p>Strong flavour and spice for food processing and commercial use.</p>
+      </div>
+
+      <div class="product">
+        <div class="emoji">📦</div>
+        <h3>Bulk Orders</h3>
+        <p>Bulk supply options for shops, traders and business customers.</p>
+      </div>
+
+      <div class="product">
+        <div class="emoji">🤝</div>
+        <h3>Retail Supply</h3>
+        <p>Reliable product supply with a focus on customer satisfaction.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pipeline" id="pipeline">
+    <h2 class="section-title">Our DevOps CI/CD Pipeline ⚙️</h2>
+
+    <div class="pipeline-grid">
+      <div class="stage">
+        <div class="emoji">💻</div>
+        <h3>GitHub</h3>
+        <p>Developer pushes code</p>
+      </div>
+
+      <div class="stage">
+        <div class="emoji">🔄</div>
+        <h3>GitHub Actions</h3>
+        <p>Workflow automation</p>
+      </div>
+
+      <div class="stage">
+        <div class="emoji">🐳</div>
+        <h3>Docker</h3>
+        <p>Build container image</p>
+      </div>
+
+      <div class="stage">
+        <div class="emoji">📦</div>
+        <h3>AWS ECR</h3>
+        <p>Store Docker image</p>
+      </div>
+
+      <div class="stage">
+        <div class="emoji">☁️</div>
+        <h3>AWS EC2</h3>
+        <p>Deploy application</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="status">
+    <h2 class="section-title">Application Information 🚀</h2>
+
+    <div class="status">
+      <p>Application: <strong>DryChilli Frontend</strong></p>
+      <p>Deployment Platform: <strong>AWS EC2</strong></p>
+      <p>Container Platform: <strong>Docker</strong></p>
+      <p>CI/CD Tool: <strong>GitHub Actions</strong></p>
+      <p>Image Registry: <strong>AWS ECR</strong></p>
+      <p>Website Status: <span class="green">● Running UI Demo</span></p>
+      <p>Last Page Visit: <strong id="visit-time">Loading...</strong></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>🌶️ MAHENDRAN TRADERS | Quality • Trust • Service</p>
+    <p>Powered by Docker, GitHub Actions and AWS</p>
+    <p>© 2026 MAHENDRAN TRADERS</p>
+  </footer>
+
+  <script>
+    document.getElementById("visit-time").textContent =
+      new Date().toLocaleString();
+  </script>
+
+</body>
+</html>
